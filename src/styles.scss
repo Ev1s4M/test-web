@@ -1,0 +1,9 @@
+:root {
+  --dark-color: #FFFFFF;
+  --light-color: #000000;
+}
+
+body{
+  background-color: var(--dark-color);
+  color: var(--light-color);
+}

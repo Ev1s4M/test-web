@@ -1,0 +1,26 @@
+.btn {
+  padding: 10px 18px;
+  border: none;
+  background-color: #026C49FF;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #079e6c;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ccc;
+  background: #f4f4f4;
+  font-size: 24px;
+}
+:host {
+  display: block;
+  background-color: #eaeaea;
+  min-height: 100vh;
+}

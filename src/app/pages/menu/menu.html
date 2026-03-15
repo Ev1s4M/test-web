@@ -1,0 +1,34 @@
+<div class="header">
+  <div>Раздел: {{ currentType }}</div>
+  <div>
+    Выбрано пунктов: {{ count }}
+    |
+    Общее значение: {{ total }}
+  </div>
+</div>
+
+<div class="layout">
+  <div class="sidebar">
+    <div
+      *ngFor="let type of types"
+      class="type-item"
+      (click)="selectType(type)"
+    >
+      {{ type }}
+    </div>
+  </div>
+
+  <div class="content">
+    <div *ngFor="let item of currentMenu" class="menu-item">
+      <label>
+        <input type="checkbox" [(ngModel)]="item.selected" />
+        {{ item.name }}
+      </label>
+      <div>Value: {{ item.value }}</div>
+    </div>
+  </div>
+</div>
+
+<button routerLink="/home" class="btn">
+  перейти в меню
+</button>
